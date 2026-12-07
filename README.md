@@ -2,6 +2,10 @@
 
 # Laravel Go Meta Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-meta-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-meta-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-meta-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-meta-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-meta-ads?style=flat-square)](LICENSE.md)
+
 Meta (Facebook / Instagram) Marketing API client for [Laravel for Go](https://go.laravel.com): ad accounts, campaigns (list, insights, create, status), ad sets, ads, custom and lookalike audiences.
 
 Go port of [jeffersongoncalves/laravel-meta-ads](https://github.com/jeffersongoncalves/laravel-meta-ads). Graph API failures are a `*metaads.APIError` with the API's `error.message`; a missing ad account is `metaads.ErrMissingAdAccount`.
